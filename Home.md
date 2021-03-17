@@ -9,8 +9,12 @@
 > Vectors
 * [Vectors](https://www.youtube.com/playlist?list=PL_A4M5IAkMaf3M7rSq9M4NmLACdYuCQ_7)
 
+***
+
 > Straight lines
 * [Straight lines](https://www.youtube.com/playlist?list=PL_A4M5IAkMaf3M7rSq9M4NmLACdYuCQ_7)
+
+***
 
 
 
